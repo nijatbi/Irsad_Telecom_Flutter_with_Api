@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922060043321",
+    "project_id": "fir-irsad-telecom",
+    "storage_bucket": "fir-irsad-telecom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922060043321:android:28e1e1cbd4eacb675889e8",
+        "android_client_info": {
+          "package_name": "com.example.my_new_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9gZ5XYTAd6l-rQfH3CMq19N7M7yVd7hE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
